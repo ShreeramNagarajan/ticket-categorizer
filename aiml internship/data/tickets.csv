@@ -1,0 +1,1001 @@
+subject,body,category
+Job application,Need leave policy. Ref 86.,HR
+Business enquiry,Share pricing plans. Ref 143.,General
+General question,Please add dark mode. Ref 182.,General
+App crash,Database connection failed. Ref 127.,Technical
+Feature request,Need product details. Ref 161.,General
+General question,Share pricing plans. Ref 239.,General
+Subscription billing,Need billing clarification. Ref 249.,Billing
+Job application,Please update interview status. Ref 108.,HR
+Website down,API returns 500 error. Ref 235.,Technical
+Feature request,Interested in partnership. Ref 18.,General
+General question,Interested in partnership. Ref 88.,General
+Website down,Application crashes on startup. Ref 32.,Technical
+Payment failed,I was charged twice. Ref 124.,Billing
+Resume submission,Please update interview status. Ref 225.,HR
+Refund delayed,Need billing clarification. Ref 90.,Billing
+Double charge,Money was deducted but order failed. Ref 119.,Billing
+Invoice request,Need billing clarification. Ref 123.,Billing
+Subscription billing,Need billing clarification. Ref 211.,Billing
+Offer letter,Need leave policy. Ref 77.,HR
+Product information,Need product details. Ref 135.,General
+Subscription billing,Need billing clarification. Ref 217.,Billing
+Payment failed,I was charged twice. Ref 232.,Billing
+API error,Unable to login. Ref 36.,Technical
+Feature request,Please add dark mode. Ref 155.,General
+General question,Interested in partnership. Ref 56.,General
+API error,Unable to login. Ref 233.,Technical
+Feature request,Need product details. Ref 70.,General
+Job application,Need leave policy. Ref 153.,HR
+Double charge,Please send my GST invoice. Ref 213.,Billing
+Subscription billing,Please send my GST invoice. Ref 23.,Billing
+Offer letter,Need leave policy. Ref 2.,HR
+Database error,Unable to login. Ref 52.,Technical
+Pricing query,Need product details. Ref 41.,General
+Resume submission,When will I receive offer letter? Ref 81.,HR
+General question,Need general information. Ref 60.,General
+App crash,Unable to login. Ref 206.,Technical
+Business enquiry,Share pricing plans. Ref 61.,General
+Feature request,Need product details. Ref 139.,General
+General question,Please add dark mode. Ref 77.,General
+General question,Share pricing plans. Ref 63.,General
+Website down,Database connection failed. Ref 211.,Technical
+Double charge,Please send my GST invoice. Ref 54.,Billing
+Feature request,Interested in partnership. Ref 220.,General
+Product information,Need product details. Ref 0.,General
+Double charge,I was charged twice. Ref 55.,Billing
+Feature request,Please add dark mode. Ref 25.,General
+Pricing query,Interested in partnership. Ref 134.,General
+General question,Please add dark mode. Ref 94.,General
+Business enquiry,Need general information. Ref 175.,General
+Invoice request,Please send my GST invoice. Ref 111.,Billing
+App crash,Database connection failed. Ref 190.,Technical
+Product information,Share pricing plans. Ref 191.,General
+Product information,Need general information. Ref 211.,General
+API error,Application crashes on startup. Ref 53.,Technical
+Pricing query,Please add dark mode. Ref 203.,General
+Interview status,Need leave policy. Ref 112.,HR
+Feature request,Please add dark mode. Ref 80.,General
+Feature request,Please add dark mode. Ref 117.,General
+Offer letter,Applied for internship. Ref 54.,HR
+General question,Please add dark mode. Ref 185.,General
+Subscription billing,I was charged twice. Ref 20.,Billing
+Database error,Unable to login. Ref 16.,Technical
+Double charge,Money was deducted but order failed. Ref 1.,Billing
+Interview status,Applied for internship. Ref 57.,HR
+Invoice request,I was charged twice. Ref 175.,Billing
+Resume submission,When will I receive offer letter? Ref 17.,HR
+Payment failed,Please send my GST invoice. Ref 56.,Billing
+Double charge,I have not received my refund. Ref 143.,Billing
+Job application,Please update interview status. Ref 42.,HR
+Database error,Website is not loading. Ref 154.,Technical
+App crash,Unable to login. Ref 101.,Technical
+Leave policy,Need leave policy. Ref 248.,HR
+Login issue,Unable to login. Ref 199.,Technical
+Leave policy,Please update interview status. Ref 249.,HR
+Business enquiry,Need product details. Ref 166.,General
+Business enquiry,Share pricing plans. Ref 105.,General
+Feature request,Interested in partnership. Ref 32.,General
+Payment failed,Money was deducted but order failed. Ref 89.,Billing
+App crash,Application crashes on startup. Ref 193.,Technical
+Refund delayed,I was charged twice. Ref 218.,Billing
+Interview status,Submitting my resume. Ref 51.,HR
+API error,Unable to login. Ref 217.,Technical
+Payment failed,I was charged twice. Ref 149.,Billing
+Payment failed,I was charged twice. Ref 19.,Billing
+Leave policy,When will I receive offer letter? Ref 106.,HR
+Refund delayed,Money was deducted but order failed. Ref 226.,Billing
+Double charge,I was charged twice. Ref 62.,Billing
+General question,Need product details. Ref 124.,General
+Invoice request,Money was deducted but order failed. Ref 51.,Billing
+Resume submission,Please update interview status. Ref 232.,HR
+App crash,Database connection failed. Ref 19.,Technical
+Double charge,Need billing clarification. Ref 64.,Billing
+Business enquiry,Interested in partnership. Ref 138.,General
+Offer letter,When will I receive offer letter? Ref 150.,HR
+Feature request,Interested in partnership. Ref 145.,General
+App crash,API returns 500 error. Ref 150.,Technical
+Payment failed,Please send my GST invoice. Ref 17.,Billing
+Payment failed,Please send my GST invoice. Ref 214.,Billing
+Double charge,Money was deducted but order failed. Ref 185.,Billing
+Job application,Applied for internship. Ref 239.,HR
+Login issue,Database connection failed. Ref 227.,Technical
+Double charge,Need billing clarification. Ref 183.,Billing
+Job application,Need leave policy. Ref 245.,HR
+Refund delayed,Need billing clarification. Ref 103.,Billing
+Business enquiry,Need general information. Ref 162.,General
+Job application,Submitting my resume. Ref 176.,HR
+API error,Application crashes on startup. Ref 197.,Technical
+Invoice request,Money was deducted but order failed. Ref 32.,Billing
+Job application,Submitting my resume. Ref 110.,HR
+Double charge,Need billing clarification. Ref 245.,Billing
+Leave policy,Submitting my resume. Ref 178.,HR
+Payment failed,Need billing clarification. Ref 176.,Billing
+Resume submission,Please update interview status. Ref 71.,HR
+Invoice request,Need billing clarification. Ref 205.,Billing
+Feature request,Share pricing plans. Ref 187.,General
+Leave policy,Please update interview status. Ref 94.,HR
+Subscription billing,Money was deducted but order failed. Ref 95.,Billing
+Feature request,Share pricing plans. Ref 205.,General
+Business enquiry,Interested in partnership. Ref 16.,General
+Job application,When will I receive offer letter? Ref 113.,HR
+Login issue,Database connection failed. Ref 73.,Technical
+Offer letter,Need leave policy. Ref 217.,HR
+Pricing query,Please add dark mode. Ref 7.,General
+Website down,Website is not loading. Ref 122.,Technical
+General question,Need general information. Ref 168.,General
+API error,Application crashes on startup. Ref 94.,Technical
+Leave policy,Submitting my resume. Ref 159.,HR
+Business enquiry,Need product details. Ref 118.,General
+Feature request,Interested in partnership. Ref 33.,General
+Job application,Submitting my resume. Ref 219.,HR
+Business enquiry,Need general information. Ref 112.,General
+Login issue,Website is not loading. Ref 105.,Technical
+Job application,Applied for internship. Ref 203.,HR
+Feature request,Need product details. Ref 3.,General
+Resume submission,Please update interview status. Ref 197.,HR
+Subscription billing,Please send my GST invoice. Ref 36.,Billing
+Leave policy,Applied for internship. Ref 83.,HR
+Business enquiry,Please add dark mode. Ref 201.,General
+Product information,Interested in partnership. Ref 28.,General
+Business enquiry,Share pricing plans. Ref 218.,General
+Resume submission,Applied for internship. Ref 243.,HR
+Resume submission,Please update interview status. Ref 171.,HR
+Invoice request,I have not received my refund. Ref 231.,Billing
+General question,Please add dark mode. Ref 223.,General
+Subscription billing,Need billing clarification. Ref 177.,Billing
+API error,API returns 500 error. Ref 75.,Technical
+Website down,Unable to login. Ref 79.,Technical
+Subscription billing,Need billing clarification. Ref 240.,Billing
+General question,Need product details. Ref 240.,General
+App crash,Unable to login. Ref 225.,Technical
+Job application,When will I receive offer letter? Ref 4.,HR
+Offer letter,Applied for internship. Ref 136.,HR
+Refund delayed,Need billing clarification. Ref 189.,Billing
+API error,Database connection failed. Ref 176.,Technical
+Resume submission,When will I receive offer letter? Ref 154.,HR
+Job application,Applied for internship. Ref 242.,HR
+Website down,API returns 500 error. Ref 90.,Technical
+Business enquiry,Need general information. Ref 122.,General
+Refund delayed,I have not received my refund. Ref 237.,Billing
+Job application,Need leave policy. Ref 65.,HR
+Website down,Database connection failed. Ref 3.,Technical
+Business enquiry,Need product details. Ref 81.,General
+Offer letter,When will I receive offer letter? Ref 120.,HR
+Website down,Database connection failed. Ref 51.,Technical
+Payment failed,Need billing clarification. Ref 225.,Billing
+Offer letter,Need leave policy. Ref 188.,HR
+Subscription billing,I was charged twice. Ref 197.,Billing
+Pricing query,Need product details. Ref 11.,General
+General question,Need product details. Ref 2.,General
+Invoice request,I have not received my refund. Ref 151.,Billing
+Business enquiry,Need product details. Ref 96.,General
+Login issue,API returns 500 error. Ref 78.,Technical
+Login issue,Website is not loading. Ref 70.,Technical
+App crash,Unable to login. Ref 67.,Technical
+Business enquiry,Need product details. Ref 159.,General
+Refund delayed,Please send my GST invoice. Ref 78.,Billing
+Feature request,Need general information. Ref 45.,General
+Database error,API returns 500 error. Ref 33.,Technical
+General question,Need general information. Ref 6.,General
+Job application,Submitting my resume. Ref 7.,HR
+App crash,Website is not loading. Ref 229.,Technical
+App crash,Application crashes on startup. Ref 177.,Technical
+Database error,API returns 500 error. Ref 100.,Technical
+Offer letter,Need leave policy. Ref 168.,HR
+App crash,Application crashes on startup. Ref 39.,Technical
+Feature request,Need product details. Ref 108.,General
+Website down,Application crashes on startup. Ref 232.,Technical
+Website down,Website is not loading. Ref 248.,Technical
+Database error,API returns 500 error. Ref 141.,Technical
+Double charge,Money was deducted but order failed. Ref 174.,Billing
+General question,Please add dark mode. Ref 131.,General
+Website down,Website is not loading. Ref 34.,Technical
+Interview status,Submitting my resume. Ref 40.,HR
+Database error,Website is not loading. Ref 64.,Technical
+API error,Website is not loading. Ref 93.,Technical
+Double charge,Money was deducted but order failed. Ref 40.,Billing
+Invoice request,Please send my GST invoice. Ref 41.,Billing
+App crash,Database connection failed. Ref 15.,Technical
+Payment failed,Money was deducted but order failed. Ref 60.,Billing
+Subscription billing,Need billing clarification. Ref 10.,Billing
+Feature request,Interested in partnership. Ref 146.,General
+Business enquiry,Please add dark mode. Ref 226.,General
+Refund delayed,Need billing clarification. Ref 167.,Billing
+Invoice request,I was charged twice. Ref 239.,Billing
+Job application,When will I receive offer letter? Ref 12.,HR
+Website down,API returns 500 error. Ref 149.,Technical
+Product information,Please add dark mode. Ref 151.,General
+Business enquiry,Need general information. Ref 107.,General
+Offer letter,Submitting my resume. Ref 222.,HR
+Business enquiry,Need product details. Ref 204.,General
+Job application,When will I receive offer letter? Ref 53.,HR
+Database error,Unable to login. Ref 131.,Technical
+Website down,API returns 500 error. Ref 231.,Technical
+Refund delayed,I was charged twice. Ref 146.,Billing
+API error,Website is not loading. Ref 55.,Technical
+General question,Interested in partnership. Ref 8.,General
+App crash,Database connection failed. Ref 14.,Technical
+Database error,Website is not loading. Ref 81.,Technical
+Business enquiry,Share pricing plans. Ref 65.,General
+Resume submission,Need leave policy. Ref 25.,HR
+Leave policy,Applied for internship. Ref 102.,HR
+Pricing query,Need general information. Ref 241.,General
+Product information,Please add dark mode. Ref 163.,General
+Website down,Website is not loading. Ref 249.,Technical
+Database error,Unable to login. Ref 8.,Technical
+API error,Application crashes on startup. Ref 17.,Technical
+Double charge,Money was deducted but order failed. Ref 248.,Billing
+Resume submission,Applied for internship. Ref 79.,HR
+Interview status,Submitting my resume. Ref 115.,HR
+Subscription billing,Need billing clarification. Ref 12.,Billing
+Job application,Need leave policy. Ref 73.,HR
+General question,Please add dark mode. Ref 225.,General
+General question,Interested in partnership. Ref 229.,General
+Feature request,Please add dark mode. Ref 165.,General
+Database error,Website is not loading. Ref 47.,Technical
+Refund delayed,I have not received my refund. Ref 4.,Billing
+Feature request,Need product details. Ref 156.,General
+Subscription billing,I was charged twice. Ref 208.,Billing
+Payment failed,I have not received my refund. Ref 96.,Billing
+Subscription billing,I was charged twice. Ref 222.,Billing
+Leave policy,Applied for internship. Ref 179.,HR
+API error,Database connection failed. Ref 89.,Technical
+Database error,Website is not loading. Ref 243.,Technical
+Invoice request,I was charged twice. Ref 204.,Billing
+Feature request,Share pricing plans. Ref 104.,General
+Database error,Website is not loading. Ref 165.,Technical
+Double charge,Need billing clarification. Ref 50.,Billing
+App crash,Website is not loading. Ref 115.,Technical
+Job application,Please update interview status. Ref 196.,HR
+Feature request,Interested in partnership. Ref 119.,General
+Resume submission,Please update interview status. Ref 91.,HR
+General question,Need general information. Ref 121.,General
+Website down,Database connection failed. Ref 106.,Technical
+Resume submission,When will I receive offer letter? Ref 90.,HR
+Payment failed,Please send my GST invoice. Ref 30.,Billing
+Resume submission,Need leave policy. Ref 230.,HR
+Refund delayed,I was charged twice. Ref 152.,Billing
+Database error,Database connection failed. Ref 99.,Technical
+Interview status,Need leave policy. Ref 211.,HR
+Website down,Application crashes on startup. Ref 43.,Technical
+Resume submission,Applied for internship. Ref 132.,HR
+Website down,Database connection failed. Ref 12.,Technical
+Refund delayed,Money was deducted but order failed. Ref 11.,Billing
+Payment failed,I have not received my refund. Ref 130.,Billing
+API error,Unable to login. Ref 116.,Technical
+Login issue,API returns 500 error. Ref 24.,Technical
+Login issue,Database connection failed. Ref 6.,Technical
+Feature request,Share pricing plans. Ref 49.,General
+Website down,Application crashes on startup. Ref 123.,Technical
+API error,Database connection failed. Ref 194.,Technical
+Double charge,Need billing clarification. Ref 85.,Billing
+Offer letter,Submitting my resume. Ref 60.,HR
+Invoice request,I was charged twice. Ref 178.,Billing
+Business enquiry,Interested in partnership. Ref 114.,General
+Database error,API returns 500 error. Ref 114.,Technical
+Invoice request,Please send my GST invoice. Ref 194.,Billing
+Login issue,Unable to login. Ref 35.,Technical
+Subscription billing,I have not received my refund. Ref 207.,Billing
+Database error,Database connection failed. Ref 95.,Technical
+App crash,Unable to login. Ref 175.,Technical
+Leave policy,Submitting my resume. Ref 101.,HR
+Invoice request,Need billing clarification. Ref 7.,Billing
+Product information,Need general information. Ref 68.,General
+Subscription billing,I was charged twice. Ref 45.,Billing
+Database error,Application crashes on startup. Ref 44.,Technical
+Refund delayed,Please send my GST invoice. Ref 3.,Billing
+Website down,Application crashes on startup. Ref 60.,Technical
+Offer letter,Submitting my resume. Ref 199.,HR
+Job application,Please update interview status. Ref 97.,HR
+Invoice request,I have not received my refund. Ref 179.,Billing
+General question,Need product details. Ref 22.,General
+General question,Need general information. Ref 148.,General
+API error,API returns 500 error. Ref 166.,Technical
+Resume submission,Applied for internship. Ref 121.,HR
+Login issue,Database connection failed. Ref 40.,Technical
+Resume submission,When will I receive offer letter? Ref 129.,HR
+Interview status,Please update interview status. Ref 59.,HR
+Interview status,Please update interview status. Ref 37.,HR
+Resume submission,Applied for internship. Ref 238.,HR
+Login issue,Website is not loading. Ref 226.,Technical
+Payment failed,Please send my GST invoice. Ref 163.,Billing
+Login issue,Website is not loading. Ref 84.,Technical
+Payment failed,Money was deducted but order failed. Ref 165.,Billing
+Website down,Unable to login. Ref 26.,Technical
+General question,Need general information. Ref 86.,General
+Invoice request,I have not received my refund. Ref 27.,Billing
+Product information,Need product details. Ref 52.,General
+Website down,Website is not loading. Ref 118.,Technical
+Leave policy,When will I receive offer letter? Ref 69.,HR
+API error,Application crashes on startup. Ref 109.,Technical
+Business enquiry,Please add dark mode. Ref 111.,General
+Payment failed,Need billing clarification. Ref 147.,Billing
+Subscription billing,Money was deducted but order failed. Ref 5.,Billing
+Website down,Database connection failed. Ref 4.,Technical
+API error,Unable to login. Ref 29.,Technical
+General question,Please add dark mode. Ref 199.,General
+Database error,Website is not loading. Ref 183.,Technical
+Subscription billing,Money was deducted but order failed. Ref 63.,Billing
+API error,Application crashes on startup. Ref 83.,Technical
+Resume submission,Applied for internship. Ref 191.,HR
+Resume submission,Applied for internship. Ref 84.,HR
+Pricing query,Share pricing plans. Ref 224.,General
+Login issue,API returns 500 error. Ref 129.,Technical
+Subscription billing,Need billing clarification. Ref 84.,Billing
+Leave policy,Applied for internship. Ref 93.,HR
+Business enquiry,Need product details. Ref 46.,General
+Business enquiry,Need general information. Ref 62.,General
+Job application,Please update interview status. Ref 166.,HR
+Leave policy,Please update interview status. Ref 118.,HR
+Interview status,Need leave policy. Ref 52.,HR
+Website down,Website is not loading. Ref 151.,Technical
+Payment failed,Money was deducted but order failed. Ref 71.,Billing
+Pricing query,Need general information. Ref 53.,General
+Subscription billing,I have not received my refund. Ref 137.,Billing
+App crash,Database connection failed. Ref 162.,Technical
+Subscription billing,Please send my GST invoice. Ref 61.,Billing
+General question,Share pricing plans. Ref 189.,General
+Feature request,Need product details. Ref 214.,General
+Resume submission,Please update interview status. Ref 205.,HR
+Double charge,I was charged twice. Ref 224.,Billing
+Offer letter,Need leave policy. Ref 167.,HR
+Resume submission,Need leave policy. Ref 135.,HR
+Job application,Please update interview status. Ref 162.,HR
+Refund delayed,I was charged twice. Ref 138.,Billing
+Interview status,When will I receive offer letter? Ref 192.,HR
+Database error,Unable to login. Ref 144.,Technical
+Feature request,Need general information. Ref 69.,General
+Subscription billing,Money was deducted but order failed. Ref 106.,Billing
+Database error,API returns 500 error. Ref 246.,Technical
+API error,API returns 500 error. Ref 9.,Technical
+API error,Database connection failed. Ref 98.,Technical
+Interview status,Need leave policy. Ref 56.,HR
+Offer letter,Need leave policy. Ref 160.,HR
+Login issue,Unable to login. Ref 13.,Technical
+App crash,Application crashes on startup. Ref 157.,Technical
+Leave policy,Submitting my resume. Ref 189.,HR
+Invoice request,I have not received my refund. Ref 75.,Billing
+Leave policy,Applied for internship. Ref 158.,HR
+Website down,Application crashes on startup. Ref 169.,Technical
+Interview status,Please update interview status. Ref 140.,HR
+Feature request,Interested in partnership. Ref 90.,General
+Offer letter,Please update interview status. Ref 103.,HR
+App crash,Application crashes on startup. Ref 143.,Technical
+Offer letter,Applied for internship. Ref 184.,HR
+Website down,Unable to login. Ref 77.,Technical
+Subscription billing,Money was deducted but order failed. Ref 121.,Billing
+Resume submission,Need leave policy. Ref 43.,HR
+Product information,Please add dark mode. Ref 245.,General
+Payment failed,Money was deducted but order failed. Ref 16.,Billing
+Offer letter,Need leave policy. Ref 116.,HR
+General question,Interested in partnership. Ref 73.,General
+Payment failed,Please send my GST invoice. Ref 140.,Billing
+Pricing query,Interested in partnership. Ref 147.,General
+Leave policy,Applied for internship. Ref 172.,HR
+Double charge,I was charged twice. Ref 120.,Billing
+Invoice request,Please send my GST invoice. Ref 33.,Billing
+Feature request,Share pricing plans. Ref 44.,General
+Leave policy,Please update interview status. Ref 55.,HR
+Business enquiry,Need product details. Ref 98.,General
+Business enquiry,Interested in partnership. Ref 51.,General
+Subscription billing,Need billing clarification. Ref 247.,Billing
+Interview status,Need leave policy. Ref 210.,HR
+Business enquiry,Need product details. Ref 198.,General
+Database error,Database connection failed. Ref 69.,Technical
+Pricing query,Please add dark mode. Ref 137.,General
+App crash,Application crashes on startup. Ref 242.,Technical
+Offer letter,Submitting my resume. Ref 170.,HR
+Product information,Need general information. Ref 34.,General
+Login issue,API returns 500 error. Ref 167.,Technical
+Resume submission,Need leave policy. Ref 122.,HR
+Website down,Unable to login. Ref 45.,Technical
+Feature request,Need product details. Ref 169.,General
+Interview status,Applied for internship. Ref 75.,HR
+General question,Please add dark mode. Ref 152.,General
+App crash,Application crashes on startup. Ref 247.,Technical
+Pricing query,Interested in partnership. Ref 188.,General
+Login issue,Unable to login. Ref 137.,Technical
+Job application,When will I receive offer letter? Ref 187.,HR
+Interview status,Applied for internship. Ref 30.,HR
+Double charge,Need billing clarification. Ref 73.,Billing
+Payment failed,I was charged twice. Ref 159.,Billing
+Product information,Share pricing plans. Ref 101.,General
+Database error,Website is not loading. Ref 238.,Technical
+Leave policy,Applied for internship. Ref 216.,HR
+Refund delayed,I was charged twice. Ref 34.,Billing
+Resume submission,When will I receive offer letter? Ref 63.,HR
+Payment failed,Please send my GST invoice. Ref 160.,Billing
+Pricing query,Share pricing plans. Ref 47.,General
+Refund delayed,Please send my GST invoice. Ref 43.,Billing
+Offer letter,Applied for internship. Ref 0.,HR
+Business enquiry,Need product details. Ref 113.,General
+Login issue,API returns 500 error. Ref 218.,Technical
+Resume submission,Submitting my resume. Ref 149.,HR
+API error,Unable to login. Ref 196.,Technical
+Refund delayed,I was charged twice. Ref 98.,Billing
+Login issue,API returns 500 error. Ref 161.,Technical
+Product information,Need product details. Ref 31.,General
+Invoice request,Money was deducted but order failed. Ref 102.,Billing
+App crash,API returns 500 error. Ref 65.,Technical
+Resume submission,Submitting my resume. Ref 13.,HR
+Invoice request,Need billing clarification. Ref 157.,Billing
+Pricing query,Need general information. Ref 212.,General
+Pricing query,Need product details. Ref 102.,General
+Payment failed,Please send my GST invoice. Ref 210.,Billing
+Website down,Website is not loading. Ref 71.,Technical
+Leave policy,Need leave policy. Ref 10.,HR
+Subscription billing,Please send my GST invoice. Ref 193.,Billing
+App crash,Database connection failed. Ref 187.,Technical
+Double charge,I was charged twice. Ref 234.,Billing
+Interview status,Need leave policy. Ref 82.,HR
+Refund delayed,I have not received my refund. Ref 42.,Billing
+General question,Need product details. Ref 140.,General
+Invoice request,Money was deducted but order failed. Ref 169.,Billing
+Job application,Applied for internship. Ref 224.,HR
+Product information,Please add dark mode. Ref 196.,General
+Interview status,Applied for internship. Ref 19.,HR
+Database error,Unable to login. Ref 216.,Technical
+General question,Share pricing plans. Ref 99.,General
+Payment failed,Please send my GST invoice. Ref 65.,Billing
+Website down,Unable to login. Ref 46.,Technical
+Product information,Need product details. Ref 210.,General
+Offer letter,Please update interview status. Ref 24.,HR
+Product information,Share pricing plans. Ref 43.,General
+Product information,Interested in partnership. Ref 85.,General
+Interview status,Submitting my resume. Ref 47.,HR
+Pricing query,Need general information. Ref 92.,General
+Subscription billing,Need billing clarification. Ref 171.,Billing
+Refund delayed,I was charged twice. Ref 68.,Billing
+Website down,Application crashes on startup. Ref 163.,Technical
+Pricing query,Please add dark mode. Ref 208.,General
+General question,Interested in partnership. Ref 216.,General
+Feature request,Need product details. Ref 127.,General
+Invoice request,Money was deducted but order failed. Ref 184.,Billing
+Product information,Need product details. Ref 171.,General
+Job application,Submitting my resume. Ref 215.,HR
+Subscription billing,Need billing clarification. Ref 117.,Billing
+App crash,Database connection failed. Ref 203.,Technical
+Business enquiry,Need product details. Ref 126.,General
+Pricing query,Interested in partnership. Ref 76.,General
+Database error,API returns 500 error. Ref 230.,Technical
+Subscription billing,Please send my GST invoice. Ref 44.,Billing
+Job application,Applied for internship. Ref 145.,HR
+API error,Website is not loading. Ref 152.,Technical
+Feature request,Need general information. Ref 221.,General
+Website down,Application crashes on startup. Ref 10.,Technical
+App crash,Unable to login. Ref 74.,Technical
+Product information,Please add dark mode. Ref 5.,General
+Product information,Need product details. Ref 4.,General
+Pricing query,Please add dark mode. Ref 153.,General
+Offer letter,Submitting my resume. Ref 99.,HR
+Product information,Interested in partnership. Ref 232.,General
+Database error,Database connection failed. Ref 58.,Technical
+Product information,Share pricing plans. Ref 24.,General
+Job application,Need leave policy. Ref 35.,HR
+Feature request,Need general information. Ref 193.,General
+Refund delayed,Please send my GST invoice. Ref 127.,Billing
+App crash,Database connection failed. Ref 219.,Technical
+Website down,Application crashes on startup. Ref 72.,Technical
+Offer letter,Please update interview status. Ref 208.,HR
+Subscription billing,Need billing clarification. Ref 150.,Billing
+Invoice request,Please send my GST invoice. Ref 221.,Billing
+Resume submission,Need leave policy. Ref 109.,HR
+General question,Need general information. Ref 12.,General
+Database error,Website is not loading. Ref 215.,Technical
+Resume submission,Please update interview status. Ref 143.,HR
+Offer letter,Submitting my resume. Ref 58.,HR
+Resume submission,Submitting my resume. Ref 182.,HR
+Interview status,Need leave policy. Ref 66.,HR
+Login issue,Database connection failed. Ref 120.,Technical
+Invoice request,I was charged twice. Ref 238.,Billing
+General question,Please add dark mode. Ref 128.,General
+Leave policy,Submitting my resume. Ref 62.,HR
+Pricing query,Need general information. Ref 72.,General
+Refund delayed,I have not received my refund. Ref 52.,Billing
+Refund delayed,I have not received my refund. Ref 227.,Billing
+Refund delayed,Please send my GST invoice. Ref 29.,Billing
+Database error,Unable to login. Ref 25.,Technical
+Resume submission,Please update interview status. Ref 123.,HR
+Refund delayed,I have not received my refund. Ref 105.,Billing
+Interview status,Please update interview status. Ref 229.,HR
+Offer letter,Need leave policy. Ref 50.,HR
+Website down,Application crashes on startup. Ref 62.,Technical
+Refund delayed,Please send my GST invoice. Ref 202.,Billing
+App crash,Unable to login. Ref 180.,Technical
+Resume submission,Need leave policy. Ref 190.,HR
+Payment failed,Money was deducted but order failed. Ref 15.,Billing
+Payment failed,I was charged twice. Ref 99.,Billing
+Interview status,Please update interview status. Ref 134.,HR
+Interview status,Applied for internship. Ref 9.,HR
+Double charge,I was charged twice. Ref 199.,Billing
+Interview status,Applied for internship. Ref 92.,HR
+Resume submission,Please update interview status. Ref 233.,HR
+App crash,Unable to login. Ref 92.,Technical
+Interview status,Please update interview status. Ref 177.,HR
+Payment failed,I have not received my refund. Ref 161.,Billing
+Refund delayed,Money was deducted but order failed. Ref 80.,Billing
+Resume submission,Please update interview status. Ref 155.,HR
+Job application,Applied for internship. Ref 198.,HR
+Subscription billing,Money was deducted but order failed. Ref 101.,Billing
+Interview status,Please update interview status. Ref 186.,HR
+General question,Share pricing plans. Ref 23.,General
+Payment failed,I was charged twice. Ref 104.,Billing
+Database error,Website is not loading. Ref 134.,Technical
+Login issue,Database connection failed. Ref 50.,Technical
+General question,Please add dark mode. Ref 109.,General
+Resume submission,When will I receive offer letter? Ref 185.,HR
+Payment failed,Need billing clarification. Ref 125.,Billing
+Pricing query,Need general information. Ref 213.,General
+Subscription billing,I was charged twice. Ref 13.,Billing
+Leave policy,Submitting my resume. Ref 180.,HR
+Leave policy,Need leave policy. Ref 194.,HR
+Offer letter,Applied for internship. Ref 164.,HR
+Website down,API returns 500 error. Ref 41.,Technical
+Business enquiry,Share pricing plans. Ref 100.,General
+Refund delayed,Please send my GST invoice. Ref 58.,Billing
+Database error,Database connection failed. Ref 209.,Technical
+App crash,Database connection failed. Ref 214.,Technical
+Pricing query,Interested in partnership. Ref 10.,General
+Feature request,Interested in partnership. Ref 222.,General
+Subscription billing,I have not received my refund. Ref 135.,Billing
+Subscription billing,Please send my GST invoice. Ref 190.,Billing
+Feature request,Please add dark mode. Ref 48.,General
+Resume submission,Please update interview status. Ref 104.,HR
+Feature request,Need general information. Ref 247.,General
+Website down,Database connection failed. Ref 205.,Technical
+App crash,Application crashes on startup. Ref 142.,Technical
+Payment failed,Need billing clarification. Ref 180.,Billing
+API error,Application crashes on startup. Ref 170.,Technical
+Refund delayed,Please send my GST invoice. Ref 196.,Billing
+Feature request,Need product details. Ref 231.,General
+Payment failed,I was charged twice. Ref 216.,Billing
+Login issue,Unable to login. Ref 82.,Technical
+Database error,API returns 500 error. Ref 107.,Technical
+Product information,Interested in partnership. Ref 160.,General
+Pricing query,Share pricing plans. Ref 103.,General
+Payment failed,Money was deducted but order failed. Ref 212.,Billing
+Subscription billing,Money was deducted but order failed. Ref 74.,Billing
+App crash,Application crashes on startup. Ref 198.,Technical
+Interview status,When will I receive offer letter? Ref 107.,HR
+App crash,API returns 500 error. Ref 178.,Technical
+Invoice request,I was charged twice. Ref 86.,Billing
+Pricing query,Please add dark mode. Ref 30.,General
+Refund delayed,Please send my GST invoice. Ref 134.,Billing
+App crash,Unable to login. Ref 102.,Technical
+Offer letter,When will I receive offer letter? Ref 67.,HR
+Product information,Need general information. Ref 237.,General
+Website down,API returns 500 error. Ref 145.,Technical
+API error,Website is not loading. Ref 185.,Technical
+Interview status,Submitting my resume. Ref 183.,HR
+Offer letter,Need leave policy. Ref 141.,HR
+Product information,Need general information. Ref 40.,General
+Product information,Need product details. Ref 74.,General
+Payment failed,I have not received my refund. Ref 37.,Billing
+Feature request,Share pricing plans. Ref 215.,General
+Pricing query,Need general information. Ref 110.,General
+Interview status,Please update interview status. Ref 18.,HR
+App crash,Application crashes on startup. Ref 61.,Technical
+Double charge,Please send my GST invoice. Ref 243.,Billing
+App crash,Unable to login. Ref 224.,Technical
+General question,Share pricing plans. Ref 59.,General
+App crash,Database connection failed. Ref 97.,Technical
+Leave policy,Please update interview status. Ref 96.,HR
+Website down,Website is not loading. Ref 11.,Technical
+Database error,API returns 500 error. Ref 241.,Technical
+Resume submission,Need leave policy. Ref 32.,HR
+Payment failed,Money was deducted but order failed. Ref 219.,Billing
+Business enquiry,Need general information. Ref 157.,General
+Offer letter,Submitting my resume. Ref 241.,HR
+Login issue,Application crashes on startup. Ref 245.,Technical
+Leave policy,Need leave policy. Ref 27.,HR
+Login issue,Application crashes on startup. Ref 130.,Technical
+Feature request,Need product details. Ref 150.,General
+General question,Please add dark mode. Ref 173.,General
+App crash,Application crashes on startup. Ref 96.,Technical
+Product information,Need general information. Ref 66.,General
+Double charge,I have not received my refund. Ref 122.,Billing
+Product information,Please add dark mode. Ref 230.,General
+Payment failed,I have not received my refund. Ref 97.,Billing
+Pricing query,Share pricing plans. Ref 89.,General
+Feature request,Share pricing plans. Ref 55.,General
+Subscription billing,Money was deducted but order failed. Ref 100.,Billing
+Payment failed,I have not received my refund. Ref 166.,Billing
+Refund delayed,Money was deducted but order failed. Ref 154.,Billing
+Interview status,Please update interview status. Ref 207.,HR
+Interview status,When will I receive offer letter? Ref 234.,HR
+Website down,Application crashes on startup. Ref 88.,Technical
+Feature request,Share pricing plans. Ref 244.,General
+Subscription billing,Need billing clarification. Ref 141.,Billing
+Refund delayed,Money was deducted but order failed. Ref 209.,Billing
+Website down,Website is not loading. Ref 110.,Technical
+API error,Website is not loading. Ref 184.,Technical
+Double charge,I was charged twice. Ref 128.,Billing
+Database error,Unable to login. Ref 179.,Technical
+Product information,Need general information. Ref 149.,General
+Offer letter,When will I receive offer letter? Ref 213.,HR
+Double charge,I have not received my refund. Ref 82.,Billing
+Resume submission,Need leave policy. Ref 36.,HR
+Website down,Database connection failed. Ref 5.,Technical
+Invoice request,I have not received my refund. Ref 77.,Billing
+Job application,Please update interview status. Ref 98.,HR
+Refund delayed,I was charged twice. Ref 31.,Billing
+Leave policy,Please update interview status. Ref 138.,HR
+Product information,Please add dark mode. Ref 194.,General
+Resume submission,Submitting my resume. Ref 100.,HR
+Resume submission,Applied for internship. Ref 235.,HR
+Business enquiry,Interested in partnership. Ref 91.,General
+App crash,Website is not loading. Ref 80.,Technical
+Subscription billing,Please send my GST invoice. Ref 153.,Billing
+Offer letter,When will I receive offer letter? Ref 204.,HR
+Website down,Unable to login. Ref 208.,Technical
+Database error,API returns 500 error. Ref 21.,Technical
+Double charge,Please send my GST invoice. Ref 242.,Billing
+API error,Application crashes on startup. Ref 125.,Technical
+Business enquiry,Interested in partnership. Ref 158.,General
+Database error,Database connection failed. Ref 124.,Technical
+Leave policy,When will I receive offer letter? Ref 38.,HR
+Feature request,Need product details. Ref 164.,General
+Resume submission,Applied for internship. Ref 181.,HR
+Payment failed,Need billing clarification. Ref 133.,Billing
+Subscription billing,I was charged twice. Ref 148.,Billing
+Offer letter,When will I receive offer letter? Ref 20.,HR
+Subscription billing,Need billing clarification. Ref 131.,Billing
+Payment failed,Money was deducted but order failed. Ref 118.,Billing
+General question,Please add dark mode. Ref 1.,General
+Business enquiry,Need general information. Ref 176.,General
+Offer letter,Need leave policy. Ref 45.,HR
+Payment failed,I was charged twice. Ref 172.,Billing
+Resume submission,When will I receive offer letter? Ref 114.,HR
+Invoice request,Money was deducted but order failed. Ref 8.,Billing
+Job application,When will I receive offer letter? Ref 3.,HR
+Subscription billing,I was charged twice. Ref 66.,Billing
+App crash,Application crashes on startup. Ref 1.,Technical
+Leave policy,Submitting my resume. Ref 125.,HR
+Subscription billing,I have not received my refund. Ref 0.,Billing
+Website down,API returns 500 error. Ref 27.,Technical
+Leave policy,Submitting my resume. Ref 226.,HR
+Leave policy,Applied for internship. Ref 173.,HR
+API error,API returns 500 error. Ref 182.,Technical
+Database error,API returns 500 error. Ref 213.,Technical
+Product information,Need product details. Ref 242.,General
+Product information,Interested in partnership. Ref 172.,General
+Product information,Need product details. Ref 125.,General
+API error,Unable to login. Ref 236.,Technical
+Database error,Application crashes on startup. Ref 192.,Technical
+Database error,Application crashes on startup. Ref 147.,Technical
+Invoice request,Please send my GST invoice. Ref 49.,Billing
+Login issue,Database connection failed. Ref 222.,Technical
+Pricing query,Need general information. Ref 170.,General
+Job application,Need leave policy. Ref 95.,HR
+Database error,Website is not loading. Ref 135.,Technical
+Offer letter,Need leave policy. Ref 130.,HR
+Invoice request,I was charged twice. Ref 113.,Billing
+Double charge,Please send my GST invoice. Ref 164.,Billing
+Product information,Need product details. Ref 14.,General
+Database error,Unable to login. Ref 168.,Technical
+Subscription billing,I have not received my refund. Ref 46.,Billing
+Website down,Database connection failed. Ref 38.,Technical
+Pricing query,Need general information. Ref 87.,General
+Login issue,Database connection failed. Ref 153.,Technical
+Refund delayed,Please send my GST invoice. Ref 116.,Billing
+API error,Website is not loading. Ref 171.,Technical
+Product information,Interested in partnership. Ref 248.,General
+Website down,Application crashes on startup. Ref 160.,Technical
+Job application,Submitting my resume. Ref 244.,HR
+Resume submission,Please update interview status. Ref 228.,HR
+Database error,Unable to login. Ref 119.,Technical
+Double charge,Please send my GST invoice. Ref 94.,Billing
+Pricing query,Need product details. Ref 84.,General
+Interview status,Submitting my resume. Ref 236.,HR
+Payment failed,I was charged twice. Ref 112.,Billing
+Job application,Need leave policy. Ref 218.,HR
+Resume submission,Submitting my resume. Ref 202.,HR
+Job application,Please update interview status. Ref 14.,HR
+Job application,Please update interview status. Ref 195.,HR
+Interview status,Applied for internship. Ref 147.,HR
+Login issue,Unable to login. Ref 159.,Technical
+API error,Unable to login. Ref 128.,Technical
+Subscription billing,Please send my GST invoice. Ref 220.,Billing
+Database error,API returns 500 error. Ref 186.,Technical
+Interview status,Submitting my resume. Ref 161.,HR
+Feature request,Interested in partnership. Ref 233.,General
+Feature request,Need product details. Ref 183.,General
+Invoice request,I have not received my refund. Ref 162.,Billing
+Database error,Unable to login. Ref 7.,Technical
+Job application,When will I receive offer letter? Ref 137.,HR
+Invoice request,Need billing clarification. Ref 92.,Billing
+Job application,Submitting my resume. Ref 64.,HR
+General question,Please add dark mode. Ref 186.,General
+Subscription billing,I have not received my refund. Ref 22.,Billing
+Offer letter,Submitting my resume. Ref 49.,HR
+Job application,Please update interview status. Ref 157.,HR
+Resume submission,Need leave policy. Ref 87.,HR
+General question,Share pricing plans. Ref 15.,General
+Invoice request,Please send my GST invoice. Ref 215.,Billing
+General question,Interested in partnership. Ref 249.,General
+Invoice request,Please send my GST invoice. Ref 93.,Billing
+Job application,Please update interview status. Ref 48.,HR
+Business enquiry,Need product details. Ref 178.,General
+Feature request,Need product details. Ref 27.,General
+API error,Website is not loading. Ref 91.,Technical
+Leave policy,When will I receive offer letter? Ref 29.,HR
+Refund delayed,Money was deducted but order failed. Ref 81.,Billing
+App crash,Application crashes on startup. Ref 48.,Technical
+Login issue,Database connection failed. Ref 112.,Technical
+Interview status,Need leave policy. Ref 200.,HR
+Pricing query,Interested in partnership. Ref 39.,General
+Business enquiry,Need product details. Ref 179.,General
+Offer letter,Applied for internship. Ref 72.,HR
+General question,Need product details. Ref 26.,General
+Login issue,Application crashes on startup. Ref 113.,Technical
+Business enquiry,Share pricing plans. Ref 234.,General
+Leave policy,Please update interview status. Ref 220.,HR
+Website down,Database connection failed. Ref 164.,Technical
+Feature request,Need general information. Ref 54.,General
+Login issue,API returns 500 error. Ref 30.,Technical
+Subscription billing,Money was deducted but order failed. Ref 200.,Billing
+API error,Database connection failed. Ref 126.,Technical
+Login issue,Unable to login. Ref 85.,Technical
+General question,Please add dark mode. Ref 13.,General
+Database error,Application crashes on startup. Ref 244.,Technical
+Website down,API returns 500 error. Ref 111.,Technical
+Database error,Website is not loading. Ref 76.,Technical
+Double charge,Please send my GST invoice. Ref 188.,Billing
+Invoice request,Please send my GST invoice. Ref 59.,Billing
+Payment failed,Need billing clarification. Ref 18.,Billing
+App crash,Database connection failed. Ref 237.,Technical
+Interview status,Need leave policy. Ref 240.,HR
+Business enquiry,Interested in partnership. Ref 42.,General
+Refund delayed,Need billing clarification. Ref 198.,Billing
+API error,Website is not loading. Ref 201.,Technical
+Resume submission,Submitting my resume. Ref 41.,HR
+Subscription billing,Please send my GST invoice. Ref 35.,Billing
+Double charge,I was charged twice. Ref 236.,Billing
+Job application,When will I receive offer letter? Ref 22.,HR
+Offer letter,Please update interview status. Ref 214.,HR
+Website down,Website is not loading. Ref 207.,Technical
+Subscription billing,I have not received my refund. Ref 2.,Billing
+Job application,Submitting my resume. Ref 212.,HR
+Login issue,Unable to login. Ref 228.,Technical
+Website down,Website is not loading. Ref 133.,Technical
+API error,Database connection failed. Ref 139.,Technical
+Leave policy,Applied for internship. Ref 223.,HR
+Job application,Applied for internship. Ref 169.,HR
+General question,Need product details. Ref 71.,General
+Double charge,Need billing clarification. Ref 230.,Billing
+App crash,API returns 500 error. Ref 188.,Technical
+Login issue,API returns 500 error. Ref 223.,Technical
+Double charge,I was charged twice. Ref 76.,Billing
+Invoice request,I was charged twice. Ref 57.,Billing
+Double charge,Need billing clarification. Ref 139.,Billing
+API error,Application crashes on startup. Ref 174.,Technical
+Business enquiry,Share pricing plans. Ref 75.,General
+Interview status,Applied for internship. Ref 206.,HR
+General question,Need product details. Ref 19.,General
+Subscription billing,Money was deducted but order failed. Ref 79.,Billing
+Interview status,When will I receive offer letter? Ref 139.,HR
+Feature request,Please add dark mode. Ref 195.,General
+Double charge,Please send my GST invoice. Ref 28.,Billing
+App crash,Website is not loading. Ref 240.,Technical
+General question,Need general information. Ref 116.,General
+Login issue,Application crashes on startup. Ref 220.,Technical
+Payment failed,Money was deducted but order failed. Ref 25.,Billing
+Invoice request,Please send my GST invoice. Ref 88.,Billing
+Job application,Submitting my resume. Ref 193.,HR
+Product information,Please add dark mode. Ref 58.,General
+Double charge,I was charged twice. Ref 206.,Billing
+General question,Interested in partnership. Ref 83.,General
+Double charge,Please send my GST invoice. Ref 156.,Billing
+Resume submission,Submitting my resume. Ref 246.,HR
+Feature request,Share pricing plans. Ref 79.,General
+Pricing query,Need general information. Ref 209.,General
+Offer letter,Applied for internship. Ref 28.,HR
+Business enquiry,Need product details. Ref 29.,General
+Login issue,Website is not loading. Ref 37.,Technical
+Job application,Applied for internship. Ref 44.,HR
+Product information,Need product details. Ref 236.,General
+Leave policy,When will I receive offer letter? Ref 165.,HR
+Database error,Application crashes on startup. Ref 156.,Technical
+Double charge,I have not received my refund. Ref 228.,Billing
+Double charge,I was charged twice. Ref 14.,Billing
+Leave policy,Applied for internship. Ref 33.,HR
+Product information,Share pricing plans. Ref 206.,General
+Website down,Database connection failed. Ref 22.,Technical
+Double charge,Money was deducted but order failed. Ref 223.,Billing
+Feature request,Need general information. Ref 35.,General
+Double charge,I was charged twice. Ref 53.,Billing
+Product information,Interested in partnership. Ref 200.,General
+Product information,Please add dark mode. Ref 36.,General
+Website down,Application crashes on startup. Ref 54.,Technical
+Offer letter,Submitting my resume. Ref 209.,HR
+General question,Need general information. Ref 219.,General
+Job application,Submitting my resume. Ref 76.,HR
+Product information,Need product details. Ref 82.,General
+Double charge,Need billing clarification. Ref 132.,Billing
+App crash,Unable to login. Ref 56.,Technical
+Pricing query,Need general information. Ref 184.,General
+Product information,Need general information. Ref 202.,General
+Double charge,Need billing clarification. Ref 107.,Billing
+Database error,Application crashes on startup. Ref 0.,Technical
+API error,Database connection failed. Ref 57.,Technical
+Leave policy,When will I receive offer letter? Ref 163.,HR
+Resume submission,When will I receive offer letter? Ref 68.,HR
+Login issue,Database connection failed. Ref 23.,Technical
+Offer letter,Applied for internship. Ref 105.,HR
+Offer letter,Submitting my resume. Ref 34.,HR
+Resume submission,When will I receive offer letter? Ref 46.,HR
+Interview status,Applied for internship. Ref 85.,HR
+Business enquiry,Interested in partnership. Ref 217.,General
+Subscription billing,Money was deducted but order failed. Ref 47.,Billing
+Invoice request,I was charged twice. Ref 9.,Billing
+Payment failed,Need billing clarification. Ref 192.,Billing
+Database error,Application crashes on startup. Ref 234.,Technical
+Database error,Database connection failed. Ref 140.,Technical
+Interview status,Please update interview status. Ref 6.,HR
+Leave policy,Need leave policy. Ref 8.,HR
+Subscription billing,Need billing clarification. Ref 39.,Billing
+Business enquiry,Interested in partnership. Ref 141.,General
+Offer letter,Submitting my resume. Ref 11.,HR
+Refund delayed,I have not received my refund. Ref 229.,Billing
+Subscription billing,I have not received my refund. Ref 126.,Billing
+Invoice request,Money was deducted but order failed. Ref 70.,Billing
+Invoice request,Need billing clarification. Ref 203.,Billing
+Database error,Website is not loading. Ref 138.,Technical
+Pricing query,Need general information. Ref 95.,General
+Leave policy,Submitting my resume. Ref 174.,HR
+Job application,Submitting my resume. Ref 5.,HR
+Offer letter,Applied for internship. Ref 144.,HR
+Subscription billing,I have not received my refund. Ref 181.,Billing
+Database error,Unable to login. Ref 221.,Technical
+Pricing query,Need general information. Ref 106.,General
+Database error,Database connection failed. Ref 204.,Technical
+Resume submission,Submitting my resume. Ref 88.,HR
+Leave policy,Need leave policy. Ref 31.,HR
+Business enquiry,Please add dark mode. Ref 97.,General
+Job application,Please update interview status. Ref 227.,HR
+Login issue,Website is not loading. Ref 28.,Technical
+Double charge,Please send my GST invoice. Ref 91.,Billing
+Offer letter,When will I receive offer letter? Ref 117.,HR
+Offer letter,When will I receive offer letter? Ref 26.,HR
+Payment failed,I have not received my refund. Ref 173.,Billing
+Pricing query,Please add dark mode. Ref 130.,General
+Job application,Need leave policy. Ref 148.,HR
+Resume submission,Need leave policy. Ref 127.,HR
+App crash,API returns 500 error. Ref 212.,Technical
+Business enquiry,Share pricing plans. Ref 207.,General
+App crash,API returns 500 error. Ref 108.,Technical
+Website down,Website is not loading. Ref 18.,Technical
+Invoice request,I have not received my refund. Ref 83.,Billing
+Resume submission,Need leave policy. Ref 133.,HR
+Payment failed,I have not received my refund. Ref 145.,Billing
+General question,Need product details. Ref 136.,General
+Subscription billing,I was charged twice. Ref 246.,Billing
+Interview status,Applied for internship. Ref 124.,HR
+Website down,Application crashes on startup. Ref 2.,Technical
+Offer letter,Applied for internship. Ref 151.,HR
+Feature request,Interested in partnership. Ref 132.,General
+Pricing query,Please add dark mode. Ref 181.,General
+Product information,Need product details. Ref 93.,General
+Business enquiry,Share pricing plans. Ref 21.,General
+Offer letter,Need leave policy. Ref 146.,HR
+Subscription billing,I have not received my refund. Ref 187.,Billing
+Database error,Unable to login. Ref 42.,Technical
+Interview status,Submitting my resume. Ref 247.,HR
+Leave policy,Submitting my resume. Ref 39.,HR
+Invoice request,I was charged twice. Ref 170.,Billing
+App crash,Unable to login. Ref 68.,Technical
+General question,Need general information. Ref 17.,General
+Business enquiry,Share pricing plans. Ref 174.,General
+Website down,Unable to login. Ref 87.,Technical
+Feature request,Share pricing plans. Ref 228.,General
+Pricing query,Need product details. Ref 64.,General
+Feature request,Share pricing plans. Ref 238.,General
+Business enquiry,Interested in partnership. Ref 192.,General
+Double charge,Money was deducted but order failed. Ref 108.,Billing
+Feature request,Please add dark mode. Ref 57.,General
+API error,API returns 500 error. Ref 195.,Technical
+Refund delayed,Money was deducted but order failed. Ref 109.,Billing
+Interview status,Please update interview status. Ref 70.,HR
+Offer letter,Applied for internship. Ref 111.,HR
+Refund delayed,Need billing clarification. Ref 233.,Billing
+Product information,Share pricing plans. Ref 243.,General
+Website down,API returns 500 error. Ref 86.,Technical
+Offer letter,Please update interview status. Ref 61.,HR
+Website down,Application crashes on startup. Ref 104.,Technical
+Website down,Unable to login. Ref 31.,Technical
+Pricing query,Need general information. Ref 167.,General
+Invoice request,Need billing clarification. Ref 195.,Billing
+Database error,API returns 500 error. Ref 63.,Technical
+Subscription billing,Money was deducted but order failed. Ref 168.,Billing
+Interview status,Need leave policy. Ref 119.,HR
+Offer letter,Submitting my resume. Ref 231.,HR
+Subscription billing,I have not received my refund. Ref 241.,Billing
+Interview status,Submitting my resume. Ref 128.,HR
+Offer letter,Applied for internship. Ref 175.,HR
+Website down,Website is not loading. Ref 155.,Technical
+Pricing query,Need product details. Ref 144.,General
+Double charge,I have not received my refund. Ref 244.,Billing
+Login issue,Website is not loading. Ref 173.,Technical
+Login issue,Database connection failed. Ref 59.,Technical
+Payment failed,Need billing clarification. Ref 48.,Billing
+Subscription billing,Please send my GST invoice. Ref 67.,Billing
+Refund delayed,I have not received my refund. Ref 21.,Billing
+Subscription billing,I have not received my refund. Ref 129.,Billing
+Offer letter,Need leave policy. Ref 131.,HR
+Subscription billing,I was charged twice. Ref 69.,Billing
+Resume submission,When will I receive offer letter? Ref 15.,HR
+Database error,Website is not loading. Ref 158.,Technical
+Double charge,Please send my GST invoice. Ref 191.,Billing
+API error,Database connection failed. Ref 121.,Technical
+Login issue,Unable to login. Ref 49.,Technical
+Pricing query,Share pricing plans. Ref 227.,General
+Interview status,When will I receive offer letter? Ref 80.,HR
+Interview status,Submitting my resume. Ref 126.,HR
+Login issue,Database connection failed. Ref 202.,Technical
+Interview status,Applied for internship. Ref 21.,HR
+Database error,Application crashes on startup. Ref 132.,Technical
+Invoice request,Need billing clarification. Ref 26.,Billing
+General question,Need product details. Ref 120.,General
+Job application,Applied for internship. Ref 89.,HR
+Invoice request,I have not received my refund. Ref 6.,Billing
+Job application,Applied for internship. Ref 201.,HR
+Pricing query,Share pricing plans. Ref 246.,General
+Resume submission,Applied for internship. Ref 16.,HR
+Invoice request,I have not received my refund. Ref 38.,Billing
+General question,Need product details. Ref 180.,General
+Business enquiry,Please add dark mode. Ref 20.,General
+Double charge,Need billing clarification. Ref 24.,Billing
+API error,Website is not loading. Ref 191.,Technical
+Website down,Application crashes on startup. Ref 148.,Technical
+Pricing query,Interested in partnership. Ref 78.,General
+Offer letter,Submitting my resume. Ref 74.,HR
+Database error,API returns 500 error. Ref 66.,Technical
+Refund delayed,Money was deducted but order failed. Ref 87.,Billing
+API error,Unable to login. Ref 189.,Technical
+API error,Unable to login. Ref 239.,Technical
+Product information,Need general information. Ref 154.,General
+Leave policy,Please update interview status. Ref 221.,HR
+Business enquiry,Share pricing plans. Ref 38.,General
+Subscription billing,I was charged twice. Ref 182.,Billing
+Invoice request,Money was deducted but order failed. Ref 142.,Billing
+Refund delayed,Money was deducted but order failed. Ref 235.,Billing
+API error,Website is not loading. Ref 146.,Technical
+Invoice request,I was charged twice. Ref 110.,Billing
+App crash,Application crashes on startup. Ref 136.,Technical
+General question,Need product details. Ref 197.,General
+Payment failed,I was charged twice. Ref 115.,Billing
+Interview status,When will I receive offer letter? Ref 237.,HR
+Pricing query,Share pricing plans. Ref 9.,General
+Resume submission,Need leave policy. Ref 23.,HR
+Feature request,Need product details. Ref 142.,General
+Pricing query,Interested in partnership. Ref 50.,General
+General question,Interested in partnership. Ref 177.,General
+Business enquiry,Need product details. Ref 115.,General
+Website down,Database connection failed. Ref 172.,Technical
+Website down,Database connection failed. Ref 117.,Technical
+Invoice request,Money was deducted but order failed. Ref 72.,Billing
+Database error,Database connection failed. Ref 181.,Technical
+Interview status,Applied for internship. Ref 152.,HR
+General question,Please add dark mode. Ref 67.,General
+Payment failed,I have not received my refund. Ref 201.,Billing
+Subscription billing,I was charged twice. Ref 114.,Billing
+Invoice request,Money was deducted but order failed. Ref 155.,Billing
+Invoice request,I was charged twice. Ref 144.,Billing
+Subscription billing,I have not received my refund. Ref 136.,Billing
+Website down,Application crashes on startup. Ref 20.,Technical
+Subscription billing,Please send my GST invoice. Ref 158.,Billing
+General question,Interested in partnership. Ref 129.,General
+Product information,Share pricing plans. Ref 133.,General
+Payment failed,I was charged twice. Ref 186.,Billing
+Business enquiry,Share pricing plans. Ref 37.,General
+Website down,Database connection failed. Ref 200.,Technical
+API error,Application crashes on startup. Ref 103.,Technical
+Product information,Interested in partnership. Ref 123.,General
+Resume submission,Need leave policy. Ref 142.,HR
+Resume submission,When will I receive offer letter? Ref 1.,HR
+Login issue,API returns 500 error. Ref 210.,Technical
+Job application,When will I receive offer letter? Ref 78.,HR
+Feature request,Share pricing plans. Ref 190.,General
+Resume submission,When will I receive offer letter? Ref 156.,HR
+Product information,Share pricing plans. Ref 235.,General
